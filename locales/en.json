@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "You Have Clocked Out",
-    "overweight_check": "You Cannot Carry Anymore Items"
+    "overweight_check": "You Cannot Carry Anymore Items",
+    "canceled": "Canceled"
   }
 }
