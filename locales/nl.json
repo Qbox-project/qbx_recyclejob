@@ -20,6 +20,7 @@
     },
     "error": {
         "you_have_clocked_out": "Je bent uitgeklokt",
-        "overweight_check": "Je kunt geen items meer dragen"
+        "overweight_check": "Je kunt geen items meer dragen",
+        "canceled": "Geannuleerd"
     }
 }

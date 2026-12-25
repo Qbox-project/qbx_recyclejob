@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "لقد تم تسجيل خروج",
-    "overweight_check": "لا يمكنك حمل المزيد من العناصر"
+    "overweight_check": "لا يمكنك حمل المزيد من العناصر",
+    "canceled": "تم الإلغاء"
   }
 }
