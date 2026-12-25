@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "退勤しました",
-    "overweight_check": "これ以上アイテムを持てません"
+    "overweight_check": "これ以上アイテムを持てません",
+    "canceled": "キャンセルしました"
   }
 }

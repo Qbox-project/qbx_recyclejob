@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Jste odhlášeni",
-    "overweight_check": "Nemůžete nést více předmětů"
+    "overweight_check": "Nemůžete nést více předmětů",
+    "canceled": "Zrušeno"
   }
 }

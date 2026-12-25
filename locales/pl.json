@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Zakończono pracę",
-    "overweight_check": "Nie można unieść więcej przedmiotów"
+    "overweight_check": "Nie można unieść więcej przedmiotów",
+    "canceled": "Anulowano"
   }
 }

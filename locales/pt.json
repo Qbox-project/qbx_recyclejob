@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Saíste de Serviço",
-    "overweight_check": "Você não pode carregar mais itens"
+    "overweight_check": "Você não pode carregar mais itens",
+    "canceled": "Cancelado"
   }
 }

@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Você se registrou como ausente",
-    "overweight_check": "Você não pode carregar mais itens"
+    "overweight_check": "Você não pode carregar mais itens",
+    "canceled": "Cancelado"
   }
 }

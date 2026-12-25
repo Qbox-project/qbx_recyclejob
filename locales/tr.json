@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Zaten mesaiyi bitirdin",
-    "overweight_check": "Artık daha fazla eşya taşıyamazsın"
+    "overweight_check": "Artık daha fazla eşya taşıyamazsın",
+    "canceled": "İptal edildi"
   }
 }

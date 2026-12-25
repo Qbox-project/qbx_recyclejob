@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Vous avez quitté votre service!",
-    "overweight_check": "Vous ne pouvez plus porter d'objets"
+    "overweight_check": "Vous ne pouvez plus porter d'objets",
+    "canceled": "Annulé"
   }
 }

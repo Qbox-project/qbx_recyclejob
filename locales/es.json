@@ -20,6 +20,7 @@
   },
   "error": {
     "you_have_clocked_out": "Has registrado la salida",
-    "overweight_check": "No puedes llevar más objetos"
+    "overweight_check": "No puedes llevar más objetos",
+    "canceled": "Cancelado"
   }
 }
