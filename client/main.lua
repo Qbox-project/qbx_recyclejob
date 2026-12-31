@@ -502,7 +502,6 @@ RegisterNetEvent('qbx_recyclejob:client:target:dropPackage', function()
     end
 
     dropPackage()
-    scrapAnim()
     destroyDeliveryTarget()
 
     if lib.progressBar({
@@ -516,12 +515,18 @@ RegisterNetEvent('qbx_recyclejob:client:target:dropPackage', function()
             mouse = true,
             combat = true
         },
+        anim = {
+            dict = 'mp_car_bomb',
+            clip = 'car_bomb_mechanic',
+            flag = 16
+        },
     }) then
-        StopAnimTask(cache.ped, 'mp_car_bomb', 'car_bomb_mechanic', 1.0)
         local nextPackage = lib.callback.await('qbx_recyclejob:server:deliverPackage', false)
         if nextPackage then getNextPackage(nextPackage) end
     else
         exports.qbx_core:Notify(locale('error.canceled'), 'error')
+        pickupPackage()
+        registerDeliveryTarget()
     end
 end)
 
